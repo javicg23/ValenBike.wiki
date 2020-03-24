@@ -2,4 +2,4 @@
 
      - Nombre de la API: http://gobiernoabierto.valencia.es/es/dataset/?id=estaciones-valenbisi
 
-* ### La base de datos la gestionaremos utilizando Firebase.
+* ### La base de datos la gestionaremos utilizando Room.
