@@ -19,7 +19,7 @@ Requiere los mismos parámetros que la llamada anterior.
 
 Si realizamos una petición de plazas disponibles en paradas de valenbisi cercanas a nuestra ubicación {"39473681","-369826"}
 
-    http://mapas.valencia.es/lanzadera/gps/valenbisi/libres/39454219/-356711
+    http://mapas.valencia.es/lanzadera/gps/valenbisi/libres/39473681/-369826
 
 *   Para solicitar las bicis disponibles solo habría que cambiar el parámetro "libres" de la petición por "disponibles".
 
